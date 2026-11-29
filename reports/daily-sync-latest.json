@@ -1,7 +1,7 @@
 {
-  "startedAt": "2026-11-28T12:35:01.464954Z",
-  "completedAt": "2026-11-28T12:47:17.534590Z",
-  "snapshotGeneratedAt": "2026-11-28T12:35:01.583026Z",
+  "startedAt": "2026-11-29T12:48:05.623560Z",
+  "completedAt": "2026-11-29T13:00:45.730581Z",
+  "snapshotGeneratedAt": "2026-11-29T12:48:05.714180Z",
   "sourcesAttempted": 40,
   "LIVE": [
     "aics",
@@ -20,7 +20,6 @@
     "fondazione_cariparma",
     "fondazione_cariplo",
     "fondazione_carisbo",
-    "fondazione_carispezia",
     "fondazione_con_il_sud",
     "fondazione_cr_firenze",
     "fondazione_cr_lucca",
@@ -39,13 +38,14 @@
     "ministero_lavoro_terzo_settore",
     "ministero_salute_ricerca_finalizzata",
     "mur_prin",
-    "pari_opportunita",
-    "veneto-bandi"
+    "pari_opportunita"
   ],
   "STALE": [
     "european_youth_foundation",
+    "fondazione_carispezia",
     "incentivi-gov",
-    "pn_scuola"
+    "pn_scuola",
+    "veneto-bandi"
   ],
   "ERROR": [],
   "FIXTURE_ONLY": [
@@ -55,20 +55,20 @@
   "sourceCounts": {
     "totalSourceCount": 42,
     "liveConfiguredSourceCount": 40,
-    "successfulSourceCount": 37,
-    "staleSourceCount": 3,
+    "successfulSourceCount": 35,
+    "staleSourceCount": 5,
     "errorSourceCount": 0,
     "fixtureOnlySourceCount": 2
   },
-  "currentRecords": 1784,
-  "archiveRecords": 6514,
+  "currentRecords": 1733,
+  "archiveRecords": 6453,
   "snapshotValid": true,
   "anomaly": {
     "status": "PASS",
     "reasons": [],
     "comparedToPrevious": true,
-    "previousCurrentRecords": 1761,
-    "candidateCurrentRecords": 1784
+    "previousCurrentRecords": 1784,
+    "candidateCurrentRecords": 1733
   },
   "syncStatus": "DATA_SYNC_OK",
   "deploymentStatus": "NOT_ATTEMPTED"
