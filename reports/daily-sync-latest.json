@@ -1,7 +1,7 @@
 {
-  "startedAt": "2026-12-08T15:01:27.969561Z",
-  "completedAt": "2026-12-08T15:13:41.669944Z",
-  "snapshotGeneratedAt": "2026-12-08T15:01:28.059165Z",
+  "startedAt": "2026-12-09T17:31:09.492007Z",
+  "completedAt": "2026-12-09T17:44:16.259093Z",
+  "snapshotGeneratedAt": "2026-12-09T17:31:09.590702Z",
   "sourcesAttempted": 40,
   "LIVE": [
     "aics",
@@ -14,7 +14,6 @@
     "erasmus-indire",
     "erasmus_inapp",
     "eu-funding-tenders",
-    "fami",
     "fondazione-cariparo",
     "fondazione-cariverona",
     "fondazione_cariparma",
@@ -44,6 +43,7 @@
   ],
   "STALE": [
     "european_youth_foundation",
+    "fami",
     "incentivi-gov",
     "pn_scuola"
   ],
@@ -55,20 +55,20 @@
   "sourceCounts": {
     "totalSourceCount": 42,
     "liveConfiguredSourceCount": 40,
-    "successfulSourceCount": 37,
-    "staleSourceCount": 3,
+    "successfulSourceCount": 36,
+    "staleSourceCount": 4,
     "errorSourceCount": 0,
     "fixtureOnlySourceCount": 2
   },
-  "currentRecords": 1930,
-  "archiveRecords": 6519,
+  "currentRecords": 1931,
+  "archiveRecords": 6522,
   "snapshotValid": true,
   "anomaly": {
     "status": "PASS",
     "reasons": [],
     "comparedToPrevious": true,
-    "previousCurrentRecords": 1950,
-    "candidateCurrentRecords": 1930
+    "previousCurrentRecords": 1930,
+    "candidateCurrentRecords": 1931
   },
   "syncStatus": "DATA_SYNC_OK",
   "deploymentStatus": "NOT_ATTEMPTED"
