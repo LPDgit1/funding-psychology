@@ -1,7 +1,7 @@
 {
-  "startedAt": "2026-12-09T17:31:09.492007Z",
-  "completedAt": "2026-12-09T17:44:16.259093Z",
-  "snapshotGeneratedAt": "2026-12-09T17:31:09.590702Z",
+  "startedAt": "2026-12-10T19:03:48.631431Z",
+  "completedAt": "2026-12-10T19:16:07.953020Z",
+  "snapshotGeneratedAt": "2026-12-10T19:03:48.737557Z",
   "sourcesAttempted": 40,
   "LIVE": [
     "aics",
@@ -60,15 +60,15 @@
     "errorSourceCount": 0,
     "fixtureOnlySourceCount": 2
   },
-  "currentRecords": 1931,
-  "archiveRecords": 6522,
+  "currentRecords": 1929,
+  "archiveRecords": 6525,
   "snapshotValid": true,
   "anomaly": {
     "status": "PASS",
     "reasons": [],
     "comparedToPrevious": true,
-    "previousCurrentRecords": 1930,
-    "candidateCurrentRecords": 1931
+    "previousCurrentRecords": 1931,
+    "candidateCurrentRecords": 1929
   },
   "syncStatus": "DATA_SYNC_OK",
   "deploymentStatus": "NOT_ATTEMPTED"
