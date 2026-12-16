@@ -1,7 +1,7 @@
 {
-  "startedAt": "2026-12-14T20:14:02.605034Z",
-  "completedAt": "2026-12-14T20:28:08.360561Z",
-  "snapshotGeneratedAt": "2026-12-14T20:14:02.689095Z",
+  "startedAt": "2026-12-15T23:56:56.059051Z",
+  "completedAt": "2026-12-16T00:09:46.862378Z",
+  "snapshotGeneratedAt": "2026-12-15T23:56:56.186721Z",
   "sourcesAttempted": 40,
   "LIVE": [
     "aics",
@@ -37,13 +37,13 @@
     "intesa_beneficenza",
     "ministero_lavoro_terzo_settore",
     "ministero_salute_ricerca_finalizzata",
+    "mur_prin",
     "pari_opportunita"
   ],
   "STALE": [
     "european_youth_foundation",
     "fami",
     "incentivi-gov",
-    "mur_prin",
     "pn_scuola",
     "veneto-bandi"
   ],
@@ -55,20 +55,20 @@
   "sourceCounts": {
     "totalSourceCount": 42,
     "liveConfiguredSourceCount": 40,
-    "successfulSourceCount": 34,
-    "staleSourceCount": 6,
+    "successfulSourceCount": 35,
+    "staleSourceCount": 5,
     "errorSourceCount": 0,
     "fixtureOnlySourceCount": 2
   },
-  "currentRecords": 1924,
-  "archiveRecords": 6526,
+  "currentRecords": 1916,
+  "archiveRecords": 6528,
   "snapshotValid": true,
   "anomaly": {
     "status": "PASS",
     "reasons": [],
     "comparedToPrevious": true,
     "previousCurrentRecords": 1924,
-    "candidateCurrentRecords": 1924
+    "candidateCurrentRecords": 1916
   },
   "syncStatus": "DATA_SYNC_OK",
   "deploymentStatus": "NOT_ATTEMPTED"
