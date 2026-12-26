@@ -1,7 +1,7 @@
 {
-  "startedAt": "2026-12-25T11:15:05.483804Z",
-  "completedAt": "2026-12-25T11:25:50.965099Z",
-  "snapshotGeneratedAt": "2026-12-25T11:15:05.607754Z",
+  "startedAt": "2026-12-26T10:44:23.439340Z",
+  "completedAt": "2026-12-26T10:55:35.692727Z",
+  "snapshotGeneratedAt": "2026-12-26T10:44:23.521617Z",
   "sourcesAttempted": 40,
   "LIVE": [
     "aics",
@@ -15,6 +15,7 @@
     "erasmus_inapp",
     "fondazione-cariparo",
     "fondazione-cariverona",
+    "fondazione_cariparma",
     "fondazione_cariplo",
     "fondazione_carisbo",
     "fondazione_carispezia",
@@ -42,7 +43,6 @@
     "eu-funding-tenders",
     "european_youth_foundation",
     "fami",
-    "fondazione_cariparma",
     "incentivi-gov",
     "ministero_lavoro_terzo_settore",
     "pn_scuola"
@@ -55,8 +55,8 @@
   "sourceCounts": {
     "totalSourceCount": 42,
     "liveConfiguredSourceCount": 40,
-    "successfulSourceCount": 33,
-    "staleSourceCount": 7,
+    "successfulSourceCount": 34,
+    "staleSourceCount": 6,
     "errorSourceCount": 0,
     "fixtureOnlySourceCount": 2
   },
