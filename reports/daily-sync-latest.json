@@ -1,7 +1,7 @@
 {
-  "startedAt": "2026-12-27T10:50:38.640699Z",
-  "completedAt": "2026-12-27T11:03:02.015254Z",
-  "snapshotGeneratedAt": "2026-12-27T10:50:38.770759Z",
+  "startedAt": "2026-12-28T12:41:13.055711Z",
+  "completedAt": "2026-12-28T12:51:24.254691Z",
+  "snapshotGeneratedAt": "2026-12-28T12:41:13.172140Z",
   "sourcesAttempted": 40,
   "LIVE": [
     "aics",
@@ -13,6 +13,7 @@
     "dipendenze",
     "erasmus-indire",
     "erasmus_inapp",
+    "eu-funding-tenders",
     "fondazione-cariparo",
     "fondazione-cariverona",
     "fondazione_cariparma",
@@ -34,20 +35,20 @@
     "inail_bric",
     "interreg-italy-croatia",
     "intesa_beneficenza",
-    "ministero_salute_ricerca_finalizzata",
     "mur_prin",
     "pari_opportunita",
     "veneto-bandi"
   ],
   "STALE": [
-    "eu-funding-tenders",
     "european_youth_foundation",
     "fami",
     "incentivi-gov",
     "ministero_lavoro_terzo_settore",
     "pn_scuola"
   ],
-  "ERROR": [],
+  "ERROR": [
+    "ministero_salute_ricerca_finalizzata"
+  ],
   "FIXTURE_ONLY": [
     "veneto-fesr-calendar",
     "veneto-fse-calendar"
@@ -56,8 +57,8 @@
     "totalSourceCount": 42,
     "liveConfiguredSourceCount": 40,
     "successfulSourceCount": 34,
-    "staleSourceCount": 6,
-    "errorSourceCount": 0,
+    "staleSourceCount": 5,
+    "errorSourceCount": 1,
     "fixtureOnlySourceCount": 2
   },
   "currentRecords": 1939,
