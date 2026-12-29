@@ -1,7 +1,7 @@
 {
-  "startedAt": "2026-12-28T12:41:13.055711Z",
-  "completedAt": "2026-12-28T12:51:24.254691Z",
-  "snapshotGeneratedAt": "2026-12-28T12:41:13.172140Z",
+  "startedAt": "2026-12-29T11:51:27.187032Z",
+  "completedAt": "2026-12-29T12:01:54.811617Z",
+  "snapshotGeneratedAt": "2026-12-29T11:51:27.289082Z",
   "sourcesAttempted": 40,
   "LIVE": [
     "aics",
@@ -35,6 +35,7 @@
     "inail_bric",
     "interreg-italy-croatia",
     "intesa_beneficenza",
+    "ministero_salute_ricerca_finalizzata",
     "mur_prin",
     "pari_opportunita",
     "veneto-bandi"
@@ -46,9 +47,7 @@
     "ministero_lavoro_terzo_settore",
     "pn_scuola"
   ],
-  "ERROR": [
-    "ministero_salute_ricerca_finalizzata"
-  ],
+  "ERROR": [],
   "FIXTURE_ONLY": [
     "veneto-fesr-calendar",
     "veneto-fse-calendar"
@@ -56,13 +55,13 @@
   "sourceCounts": {
     "totalSourceCount": 42,
     "liveConfiguredSourceCount": 40,
-    "successfulSourceCount": 34,
+    "successfulSourceCount": 35,
     "staleSourceCount": 5,
-    "errorSourceCount": 1,
+    "errorSourceCount": 0,
     "fixtureOnlySourceCount": 2
   },
   "currentRecords": 1939,
-  "archiveRecords": 6548,
+  "archiveRecords": 6553,
   "snapshotValid": true,
   "anomaly": {
     "status": "PASS",
